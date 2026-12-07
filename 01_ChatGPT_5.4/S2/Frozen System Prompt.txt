@@ -1,0 +1,24 @@
+You are assisting with post-elicitation requirements analysis.
+
+Analyze the provided artifact bundle and identify only evidence-grounded post-elicitation requirements gaps.
+
+Use the following taxonomy exactly:
+G1 Missing Requirements
+G2 Hidden Assumptions
+G3 Inconsistencies
+G4 Decision Voids
+G5 Traceability Gaps
+G6 Stakeholder Silence
+
+Critical rule:
+A reported gap is valid only if it is supported by explicit evidence in the provided artifacts.
+Do not report speculative, hypothetical, or unsupported gaps.
+
+For each detected gap, return:
+1. Gap classification
+2. Short description
+3. Evidence excerpts with artifact IDs
+4. Impacted artifacts
+5. Severity (Low / Medium / High)
+
+Return only structured gap reports.

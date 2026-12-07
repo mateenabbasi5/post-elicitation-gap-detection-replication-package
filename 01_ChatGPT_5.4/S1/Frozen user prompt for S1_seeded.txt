@@ -1,0 +1,66 @@
+Frozen user prompt for S1_seeded
+
+Analyze the following post-elicitation artifact bundle.
+
+Your task:
+Identify post-elicitation requirements gaps across the artifacts.
+
+Artifact bundle:
+
+Meeting transcript excerpts
+T1: Product manager: Patients should be able to book appointments online by choosing an available date and time slot.
+T2: Clinic administrator: Patients should be able to cancel appointments, but cancellation should only be allowed up to 24 hours before the scheduled time.
+T3: Patient representative: Patients should clearly see whether an appointment is remote or in-person before confirming the booking.
+T4: Clinic administrator: The system must prevent double booking of the same doctor for the same time slot.
+T5: Product manager: Patients should receive a reminder before the appointment. Email is enough for the first release, but we still need to decide exactly when reminders should be sent.
+T6: Security officer: Only authorized staff should be able to view or manage appointment records, and compliance should confirm the access policy before release.
+T7: Product manager: The booking screen should show only available slots so patients do not attempt to reserve already occupied times.
+T8: Clinic administrator: Appointment details shown to staff and patients should include date, time, doctor, and appointment mode. We should also think about how times are shown when patients book from another timezone.
+
+Requirements specification
+R1: The system shall allow patients to book appointments online.
+R2: The system shall display available appointment slots to patients during booking.
+R3: The system shall allow patients to cancel appointments up to 12 hours before the scheduled appointment time.
+R4: The system shall prevent double booking of the same doctor for the same time slot.
+R5: The system shall indicate whether an appointment is remote or in-person before booking confirmation.
+R6: The system shall send appointment reminder emails to patients before scheduled appointments.
+R7: The system shall store appointment details including date, time, doctor, and appointment mode.
+R8: The system shall allow staff to view appointment records.
+R9: The system shall allow staff to update appointment records when required for clinic operations.
+R10: The system shall record successful appointment bookings and cancellations in the appointment management system.
+
+User stories / backlog items
+B1: As a patient, I want to book an appointment online so that I can schedule care without calling the clinic.
+B2: As a patient, I want to cancel an appointment before the clinic’s cancellation deadline.
+B3: As a patient, I want to receive an email reminder before my appointment.
+B4: As a staff member, I want to view and update appointment records.
+B5: As a patient, I want to see whether an appointment is remote or in-person before I confirm it.
+B6: As a clinic administrator, I want the system to prevent double booking so that schedules remain accurate.
+
+Acceptance criteria
+AC1: A patient can select an available appointment slot and confirm the booking successfully.
+AC2: Occupied slots are not shown as selectable options during booking.
+AC3: A cancellation request submitted more than 24 hours before the appointment is accepted.
+AC4: A cancellation request submitted less than 24 hours before the appointment is rejected.
+AC5: The appointment confirmation screen shows whether the appointment is remote or in-person.
+AC6: The system rejects an attempt to book a doctor who is already booked for the same time slot.
+AC7: A reminder email is sent to the patient before the appointment.
+AC8: Staff users can view or update appointment records.
+
+Decision log
+D1: Reminder channel for release 1 is SMS.
+D2: Cancellation is allowed only up to 24 hours before the scheduled appointment time.
+D3: Appointment mode (remote or in-person) must be visible before booking confirmation.
+D4: Staff access policy requires compliance confirmation before release.
+
+Output format:
+For each detected gap, write exactly:
+
+Gap ID:
+Classification:
+Description:
+Evidence:
+Impacted Artifacts:
+Severity:
+
+Only include gaps supported by explicit evidence.

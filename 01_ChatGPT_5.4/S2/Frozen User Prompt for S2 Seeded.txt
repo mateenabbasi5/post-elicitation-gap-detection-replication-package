@@ -1,0 +1,68 @@
+Analyze the following post-elicitation artifact bundle.
+
+Your task:
+Identify post-elicitation requirements gaps across the artifacts.
+
+Artifact bundle:
+
+Meeting transcript excerpts
+T1: Product manager: Customers should be able to request returns from their account without contacting support.
+T2: Support agent: Returns should only be allowed within 10 days of delivery.
+T3: Finance representative: Returned items must be inspected before refund approval.
+T4: Finance representative: Refunds should be processed after approval using the original payment method.
+T5: Product manager: Customers should receive notifications for return status updates, but we still need to decide exactly when those notifications should be sent.
+T6: Compliance representative: Only authorized staff should manage returns and refunds, and compliance should confirm the access policy before release.
+T7: Support agent: The system should prevent duplicate return requests for the same item.
+T8: Customer representative: Customers should see the refund method and expected processing time before confirmation. We should also think about how deadlines and status timestamps are shown when customers are in another timezone.
+
+Requirements specification
+R1: The system shall allow customers to initiate a return request from their account.
+R2: The system shall display eligible orders for return.
+R3: The system shall allow customers to select items for return.
+R4: The system shall require a return reason before submission.
+R5: The system shall validate return requests based on return policy within 7 days of delivery.
+R6: The system shall reject invalid return requests.
+R7: The system shall generate a unique Return ID.
+R8: The system shall allow admins to review return requests.
+R9: The system shall allow admins to approve or reject returns.
+R10: The system shall initiate refunds after approval.
+R11: The system shall support multiple refund methods, including card and wallet.
+R12: The system shall notify users when a return is requested.
+R13: The system shall notify users when a return is approved or rejected.
+R14: The system shall notify users when a refund is processed.
+
+User stories / backlog items
+B1: As a customer, I want to create a return request from my account so that I can request a return without contacting support.
+B2: As a customer, I want to know whether an order is eligible for return before I submit a request.
+B3: As a customer, I want to receive return status updates after I submit a request.
+B4: As a support agent, I want to review return requests and inspect returned items.
+B5: As a finance user, I want to process refunds after approved and verified returns.
+B6: As the system, I want to prevent duplicate return requests for the same item.
+
+Acceptance criteria
+AC1: A delivered order within 7 days of delivery can be selected for return request creation.
+AC2: An order older than 7 days cannot be used to create a return request.
+AC3: A duplicate return request for the same item is rejected.
+AC4: A returned item must be inspected before refund approval.
+AC5: A refund is issued only after return approval.
+AC6: Customers receive notifications when the return is requested, approved, rejected, or refunded.
+AC7: Customers can view the current return status after submission.
+AC8: Invalid return requests are rejected with a visible reason.
+
+Decision log
+D1: Refunds will be processed using the original payment method.
+D2: Returns are allowed within 7 days of delivery.
+D3: Inspection is required before refund.
+D4: Only authorized staff can manage returns, and compliance confirmation is required before release.
+
+Output format:
+For each detected gap, write exactly:
+
+Gap ID:
+Classification:
+Description:
+Evidence:
+Impacted Artifacts:
+Severity:
+
+Only include gaps supported by explicit evidence.
