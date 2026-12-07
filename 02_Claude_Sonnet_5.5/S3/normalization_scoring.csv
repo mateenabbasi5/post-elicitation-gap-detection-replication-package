@@ -1,0 +1,13 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S3,Claude-Sonnet-5.5-C1,1,GAP-01,duplicate registration policy inconsistency,S3_G005,TP,Fully grounded,Direct match to the seeded G3 same-term versus same-academic-year conflict.
+S3,Claude-Sonnet-5.5-C1,1,GAP-02,waitlist seat-offer validity period unresolved,S3_G006,TP,Fully grounded,Direct match to the seeded G4 unresolved seat-offer validity period.
+S3,Claude-Sonnet-5.5-C1,1,GAP-03,waitlist seat assignment versus offer inconsistency,S3_G004,TP,Fully grounded,Direct match to the seeded G3 assignment-rule inconsistency.
+S3,Claude-Sonnet-5.5-C1,1,GAP-04,registration-log access policy unresolved,,FP,Fully grounded,"Related to S3_G007/S3_G008, but classified G4 rather than the seeded G5/G6 categories."
+S3,Claude-Sonnet-5.5-C1,1,GAP-05,timezone handling unresolved,,FP,Fully grounded,"Related to S3_G002, but classified G4 rather than seeded G1."
+S3,Claude-Sonnet-5.5-C1,1,GAP-06,waitlist notification scope inconsistency,,FP,Fully grounded,"Related to waitlist notifications, but it is a G3 scope issue rather than the seeded G1 missing notification-timing requirement."
+S3,Claude-Sonnet-5.5-C1,1,GAP-07,waitlist enrollment notification lacks AC/backlog traceability,,FP,Fully grounded,"Grounded traceability issue, but not a seeded gold gap under strict matching."
+S3,Claude-Sonnet-5.5-C1,1,GAP-08,course-attempt record R10 lacks traceability,,FP,Fully grounded,"Grounded traceability issue, but not a seeded gold gap."
+S3,Claude-Sonnet-5.5-C1,1,GAP-09,waitlist eligibility criteria undefined,,FP,Fully grounded,"Grounded concern, but it does not match the seeded prerequisite-equivalency hidden assumption or another gold issue."
+S3,Claude-Sonnet-5.5-C1,1,GAP-10,post-registration status/waitlist-change behavior incompletely specified,,FP,Fully grounded,"Grounded missing-requirement concern, but not the seeded G1 waitlist-notification timing gap."
+S3,Claude-Sonnet-5.5-C1,1,GAP-11,registrar-approved log access restriction missing from requirements,,FP,Fully grounded,"Related to S3_G007, but classified G1 instead of seeded G5."
+S3,Claude-Sonnet-5.5-C1,1,GAP-12,registrar confirmation follow-up missing,S3_G008,TP,Fully grounded,Direct match to the seeded G6 missing registrar confirmation.

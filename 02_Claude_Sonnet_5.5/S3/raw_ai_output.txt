@@ -1,0 +1,83 @@
+Gap ID: GAP-01
+Classification: G3 Inconsistencies
+Description: Duplicate registration is scoped differently across artifacts. The transcript and acceptance criteria use "same term", while the specification uses "same academic year".
+Evidence: T7: "register for the same course twice in the same term." R6: "same course in the same academic year." AC6: "same course in the same term."
+Impacted Artifacts: T7, R6, AC6, B6
+Severity: High
+
+Gap ID: GAP-02
+Classification: G4 Decision Voids
+Description: The validity period of a waitlist seat offer was explicitly left undecided. No artifact defines how long an offer remains open before moving to the next student, and no decision log entry covers it.
+Evidence: T4: "we still need to decide how long that offer remains valid before it moves to the next student." AC4: "the first eligible waitlisted student is offered the seat." D2: "the first eligible student receives the next available seat."
+Impacted Artifacts: T4, R4, AC4, D2
+Severity: High
+
+Gap ID: GAP-03
+Classification: G3 Inconsistencies
+Description: The specification says the system assigns the seat to the waitlisted student, while the transcript and acceptance criteria say the seat is offered. The two imply different behaviors (automatic enrollment versus an offer the student accepts). D2 uses "receives", which is ambiguous.
+Evidence: T4: "should be offered the seat." R4: "shall assign an available seat to a waitlisted student." AC4: "is offered the seat." D2: "receives the next available seat."
+Impacted Artifacts: T4, R4, AC4, D2
+Severity: High
+
+Gap ID: GAP-04
+Classification: G4 Decision Voids
+Description: Access to registration logs is unresolved. The registrar's office must confirm who may access the logs, and D4 records the dependency, but no access policy is defined in any artifact.
+Evidence: T6: "the registrar's office should confirm who is allowed to access those logs." D4: "registrar confirmation is required before support access is granted." R8: "record registration actions for audit purposes." AC8: "Registration actions are logged for audit purposes."
+Impacted Artifacts: T6, R8, B5, AC8, D4
+Severity: High
+
+Gap ID: GAP-05
+Classification: G4 Decision Voids
+Description: Timezone handling for course times shown to students accessing the portal from another timezone was raised but never resolved. No requirement, criterion or decision addresses it.
+Evidence: T8: "We should also think about how course times are shown when students access the portal from another timezone." R7: "display course title, schedule, instructor, and seat availability." AC7 has no timezone condition. The decision log has no timezone entry.
+Impacted Artifacts: T8, R7, AC7
+Severity: Medium
+
+Gap ID: GAP-06
+Classification: G3 Inconsistencies
+Description: Waitlist notification scope differs across artifacts. T5 requires notification on any waitlist status change, but R9, D3 and the acceptance criteria cover only enrollment from the waitlist.
+Evidence: T5: "notified when their waitlist status changes." R9: "notify students when they are enrolled from the waitlist." D3: "Students enrolled from the waitlist will be notified." AC4 and AC5 contain no notification condition.
+Impacted Artifacts: T5, R9, D3, AC4, AC5
+Severity: Medium
+
+Gap ID: GAP-07
+Classification: G5 Traceability Gaps
+Description: Requirements R9 (waitlist enrollment notification) has no acceptance criterion and no backlog item. D3 and R9 are not verified by any testable criterion.
+Evidence: R9: "notify students when they are enrolled from the waitlist." D3: "Students enrolled from the waitlist will be notified." No B item or AC mentions notification.
+Impacted Artifacts: R9, D3, T5, B1-B6, AC1-AC8
+Severity: Medium
+
+Gap ID: GAP-08
+Classification: G5 Traceability Gaps
+Description: R10 (maintain a registration record for each course attempt) has no source in the transcript, backlog, acceptance criteria or decision log. It also overlaps with R8 (audit recording) without a stated distinction.
+Evidence: R10: "maintain a registration record for each course attempt." R8: "record registration actions for audit purposes." No T, B, AC or D item addresses course-attempt records.
+Impacted Artifacts: R10, R8
+Severity: Low
+
+Gap ID: GAP-09
+Classification: G5 Traceability Gaps
+Description: Waitlist joining (R3, B3, AC3) and waitlist ordering have no acceptance criterion for how "first eligible" is determined, and "eligible" is not defined in any artifact. T4, R4, AC4 and D2 all rely on "eligible" without a definition.
+Evidence: T4: "the first eligible student on the waitlist." AC4: "the first eligible waitlisted student." D2: "the first eligible student." No artifact defines eligibility criteria for waitlisted students.
+Impacted Artifacts: T4, R4, AC4, D2
+Severity: Medium
+
+Gap ID: GAP-10
+Classification: G1 Missing Requirements
+Description: T5 requires students to see their status and be notified of waitlist changes, but R5 and AC5 cover status display only immediately after a registration attempt (AC5) and no requirement covers viewing status afterward or reflecting waitlist changes.
+Evidence: T5: "Students should be able to see whether they are enrolled, waitlisted, or rejected." AC5: "After a registration attempt, the system displays whether the student is enrolled, waitlisted, or rejected." B4: "see my registration status after I submit a request."
+Impacted Artifacts: T5, R5, B4, AC5
+Severity: Low
+
+Gap ID: GAP-11
+Classification: G1 Missing Requirements
+Description: T6 and D4 require that access to audit and support logs be restricted to those approved by the registrar's office, but no requirement or acceptance criterion expresses this access restriction.
+Evidence: T6: "the registrar's office should confirm who is allowed to access those logs." D4: "registrar confirmation is required before support access is granted." R8 and AC8 cover logging only, not access control.
+Impacted Artifacts: T6, D4, R8, AC8, B5
+Severity: Medium
+
+Gap ID: GAP-12
+Classification: G6 Stakeholder Silence
+Description: Registrar confirmation of the log access policy is required before support access is granted (T6, D4), but no confirmation or follow-up from the registrar's office is recorded in any artifact.
+Evidence: T6: "the registrar's office should confirm who is allowed to access those logs." D4: "registrar confirmation is required before support access is granted." No artifact records the confirmation.
+Impacted Artifacts: T6, D4, R8, B5
+Severity: Low

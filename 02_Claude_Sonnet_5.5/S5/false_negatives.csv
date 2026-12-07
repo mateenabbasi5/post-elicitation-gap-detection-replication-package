@@ -1,0 +1,4 @@
+﻿Scenario,Gold_ID,Gap_Type,Notes_on_why_it_was_missed
+S5,S5_G002,G1,Claude detected validation enforcement as the seeded G3 inconsistency (GAP-02) but did not separately report the seeded G1 missing bulk-update validation rule.
+S5,S5_G003,G2,Claude did not identify the hidden assumption about what makes an inventory update valid.
+S5,S5_G007,G5,"Claude reported related authorization concerns as G3/G4 (GAP-03/GAP-06), but did not report the seeded G5 bulk-update access-control traceability gap."

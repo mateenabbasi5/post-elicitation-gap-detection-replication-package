@@ -1,0 +1,13 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S4,Claude-Sonnet-5.5-C1,1,GAP-01,finance verification/approval enforcement inconsistency,S4_G005,TP,Fully grounded,Direct match to the seeded G3 inconsistency in finance verification enforcement.
+S4,Claude-Sonnet-5.5-C1,1,GAP-02,approval responsibility wording inconsistency,S4_G004,TP,Fully grounded,Direct match to the seeded G3 approver-role wording inconsistency.
+S4,Claude-Sonnet-5.5-C1,1,GAP-03,rejected-claim handling unresolved,S4_G006,TP,Fully grounded,Direct match to the seeded G4 rejected-claim decision void.
+S4,Claude-Sonnet-5.5-C1,1,GAP-04,partial reimbursement unresolved,,FP,Fully grounded,Same underlying topic as S4_G002 but classified G4 rather than seeded G1; strict category matching makes it an FP.
+S4,Claude-Sonnet-5.5-C1,1,GAP-05,audit-log access policy unresolved,,FP,Fully grounded,"Related to S4_G007/S4_G008, but classified G4 rather than seeded G5/G6."
+S4,Claude-Sonnet-5.5-C1,1,GAP-06,reimbursement processing time missing,S4_G001,TP,Fully grounded,Direct match to the seeded G1 missing reimbursement-processing-time requirement.
+S4,Claude-Sonnet-5.5-C1,1,GAP-07,fraud prevention requirement missing,,FP,Fully grounded,"Grounded issue, but not one of the seeded gold gaps."
+S4,Claude-Sonnet-5.5-C1,1,GAP-08,authorized-approver restriction missing from requirements,,FP,Fully grounded,"Grounded access-control concern, but not a seeded G1 gap and does not match G5 under strict category rules."
+S4,Claude-Sonnet-5.5-C1,1,GAP-09,finance receipt verification/receipt validity incompletely specified,,FP,Fully grounded,"Grounded concern, but it does not match the seeded G2 receipt-validity hidden assumption or G3 finance-enforcement issue under strict category/issue matching."
+S4,Claude-Sonnet-5.5-C1,1,GAP-10,travel-policy validation lacks downstream traceability,,FP,Fully grounded,"Grounded traceability concern, but not a seeded gold gap."
+S4,Claude-Sonnet-5.5-C1,1,GAP-11,audit logging lacks backlog/acceptance traceability,,FP,Fully grounded,"Grounded G5 issue, but it concerns audit-logging coverage rather than the seeded audit-log access-policy traceability gap."
+S4,Claude-Sonnet-5.5-C1,1,GAP-12,compliance confirmation for audit-log access missing,S4_G008,TP,Fully grounded,Direct match to the seeded G6 missing compliance confirmation.

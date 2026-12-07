@@ -1,0 +1,5 @@
+﻿Scenario,Gold_ID,Gap_Type,Notes_on_why_it_was_missed
+S3,S3_G001,G1,Claude reported notification-scope and traceability concerns (GAP-06/GAP-07) but did not report the seeded G1 missing requirement for waitlist-notification timing.
+S3,S3_G002,G1,Claude raised timezone handling as a G4 decision void (GAP-05) rather than the seeded G1 missing requirement.
+S3,S3_G003,G2,Claude did not identify the hidden assumption concerning prerequisite-equivalency handling.
+S3,S3_G007,G5,"Claude reported log-access concerns as G4/G1 (GAP-04/GAP-11), but did not report the seeded G5 traceability gap."

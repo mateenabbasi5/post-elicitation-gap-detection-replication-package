@@ -1,0 +1,76 @@
+Gap ID: GAP-01
+Classification: G3 Inconsistencies
+Description: The specification states a 12-hour cancellation cutoff, while the transcript, acceptance criteria and decision log all state 24 hours.
+Evidence: R3: "cancel appointments up to 12 hours before the scheduled appointment time." T2: "cancellation should only be allowed up to 24 hours before the scheduled time." D2: "Cancellation is allowed only up to 24 hours before the scheduled appointment time." AC3/AC4 use a 24-hour threshold.
+Impacted Artifacts: T2, R3, AC3, AC4, D2, B2
+Severity: High
+
+Gap ID: GAP-02
+Classification: G3 Inconsistencies
+Description: The reminder channel conflicts. The transcript says email is enough for release 1, and the specification, backlog and acceptance criteria all specify email, but the decision log sets SMS.
+Evidence: T5: "Email is enough for the first release." R6: "send appointment reminder emails." B3: "email reminder." AC7: "A reminder email is sent." D1: "Reminder channel for release 1 is SMS."
+Impacted Artifacts: T5, R6, B3, AC7, D1
+Severity: High
+
+Gap ID: GAP-03
+Classification: G4 Decision Voids
+Description: The reminder timing was explicitly left undecided, and no artifact defines it. R6 and AC7 only say "before" the appointment, and the decision log has no entry on timing.
+Evidence: T5: "we still need to decide exactly when reminders should be sent." R6: "before scheduled appointments." AC7: "before the appointment."
+Impacted Artifacts: T5, R6, B3, AC7, D1
+Severity: Medium
+
+Gap ID: GAP-04
+Classification: G4 Decision Voids
+Description: The staff access policy is unresolved. The security officer said compliance must confirm it before release, and the decision log records the same dependency, but no decision or confirmed policy exists. The specification and acceptance criteria define no role or authorization restrictions.
+Evidence: T6: "Only authorized staff should be able to view or manage appointment records, and compliance should confirm the access policy before release." D4: "Staff access policy requires compliance confirmation before release." R8/R9: "allow staff to view/update appointment records." AC8: "Staff users can view or update appointment records."
+Impacted Artifacts: T6, R8, R9, B4, AC8, D4
+Severity: High
+
+Gap ID: GAP-05
+Classification: G1 Missing Requirements
+Description: The transcript requires that only authorized staff can view or manage records, but no requirement or acceptance criterion expresses this restriction. R8, R9 and AC8 refer to "staff" generically, with no authorization constraint and no testable access-control check.
+Evidence: T6: "Only authorized staff should be able to view or manage appointment records." R8: "allow staff to view appointment records." AC8: "Staff users can view or update appointment records."
+Impacted Artifacts: T6, R8, R9, B4, AC8
+Severity: High
+
+Gap ID: GAP-06
+Classification: G4 Decision Voids
+Description: The handling of times for patients booking from another timezone was raised but never resolved. No requirement, criterion or decision covers timezone display or storage.
+Evidence: T8: "We should also think about how times are shown when patients book from another timezone." R7: "store appointment details including date, time, doctor, and appointment mode" (no timezone). The decision log has no timezone entry.
+Impacted Artifacts: T8, R7, R2, AC1
+Severity: Medium
+
+Gap ID: GAP-07
+Classification: G5 Traceability Gaps
+Description: R10 (recording successful bookings and cancellations) has no source in the transcript, no backlog item, no acceptance criterion and no decision entry.
+Evidence: R10: "record successful appointment bookings and cancellations in the appointment management system." No transcript excerpt, B-item or AC addresses recording or logging.
+Impacted Artifacts: R10
+Severity: Low
+
+Gap ID: GAP-08
+Classification: G5 Traceability Gaps
+Description: Appointment details shown to staff and patients (T8) and stored (R7) have no backlog item and no acceptance criterion verifying that date, time, doctor and mode are displayed or stored. AC5 covers only the mode, on the confirmation screen.
+Evidence: T8: "Appointment details shown to staff and patients should include date, time, doctor, and appointment mode." R7: "store appointment details including date, time, doctor, and appointment mode." AC5: "confirmation screen shows whether the appointment is remote or in-person."
+Impacted Artifacts: T8, R7, B1–B6, AC1–AC8
+Severity: Medium
+
+Gap ID: GAP-09
+Classification: G1 Missing Requirements
+Description: The specification and acceptance criteria do not capture the "available slots only" display behavior stated in the transcript. R2 says slots are "displayed," but none of the requirements states that occupied slots must be excluded. This is covered only at the acceptance-criteria level (AC2), so R2 and AC2 are inconsistent in strength.
+Evidence: T7: "The booking screen should show only available slots." R2: "display available appointment slots to patients during booking." AC2: "Occupied slots are not shown as selectable options during booking." (AC2 says "not selectable", while T7 says "show only available", which is a different behavior.)
+Impacted Artifacts: T7, R2, AC2
+Severity: Low
+
+Gap ID: GAP-10
+Classification: G3 Inconsistencies
+Description: R9 and B4 allow staff to update appointment records "when required for clinic operations," a broader capability than T6 describes ("view or manage"), with no defined scope or limits. The T6 and R9 wording differs, and the allowed updates are not specified.
+Evidence: T6: "view or manage appointment records." R9: "update appointment records when required for clinic operations." B4: "view and update appointment records." AC8: "view or update" (B4 says "and", AC8 says "or").
+Impacted Artifacts: T6, R9, B4, AC8
+Severity: Low
+
+Gap ID: GAP-11
+Classification: G6 Stakeholder Silence
+Description: Doctors and clinical staff, whose schedules are affected by double-booking prevention, cancellations and record updates, are not represented among the stakeholders who spoke, and the compliance confirmation required by T6/D4 has no recorded input.
+Evidence: T4: "prevent double booking of the same doctor for the same time slot." T6/D4: compliance confirmation required before release. The transcript speakers are the Product manager, Clinic administrator, Patient representative and Security officer only. No compliance or doctor input is recorded in any artifact.
+Impacted Artifacts: T4, T6, R4, R8, R9, D4
+Severity: Low

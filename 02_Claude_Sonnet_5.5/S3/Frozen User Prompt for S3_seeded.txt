@@ -1,0 +1,66 @@
+Frozen user prompt for S3_seeded
+Analyze the following post-elicitation artifact bundle.
+
+Your task:
+Identify post-elicitation requirements gaps across the artifacts.
+
+Artifact bundle:
+
+Meeting transcript excerpts
+T1: Registrar: Students should be able to register for available courses through the online portal.
+T2: Academic advisor: Students should be prevented from registering for a course if prerequisite courses have not been completed.
+T3: Student representative: If a course is full, students should be able to join a waitlist.
+T4: Registrar: When a seat becomes available, the first eligible student on the waitlist should be offered the seat, but we still need to decide how long that offer remains valid before it moves to the next student.
+T5: System analyst: Students should be able to see whether they are enrolled, waitlisted, or rejected, and they should be notified when their waitlist status changes.
+T6: Registrar: Registration actions should be recorded for auditing and support purposes, and the registrar’s office should confirm who is allowed to access those logs.
+T7: Academic advisor: Students should not be able to register for the same course twice in the same term.
+T8: Student representative: The registration screen should show the course title, schedule, instructor, and current seat availability. We should also think about how course times are shown when students access the portal from another timezone.
+
+Requirements specification
+R1: The system shall allow students to register for available courses through the online portal.
+R2: The system shall validate prerequisite completion before course registration.
+R3: The system shall allow students to join a waitlist for a full course.
+R4: The system shall assign an available seat to a waitlisted student when a seat becomes available.
+R5: The system shall display registration status as enrolled, waitlisted, or rejected.
+R6: The system shall prevent duplicate registration for the same course in the same academic year.
+R7: The system shall display course title, schedule, instructor, and seat availability during registration.
+R8: The system shall record registration actions for audit purposes.
+R9: The system shall notify students when they are enrolled from the waitlist.
+R10: The system shall maintain a registration record for each course attempt.
+
+User stories / backlog items
+B1: As a student, I want to register for courses online so that I can complete enrollment without visiting the registrar’s office.
+B2: As a student, I want the system to check prerequisites before enrollment so that I only register for eligible courses.
+B3: As a student, I want to join a waitlist when a course is full.
+B4: As a student, I want to see my registration status after I submit a request.
+B5: As a registrar, I want registration actions recorded for audit and support purposes.
+B6: As the system, I want to prevent duplicate course registration.
+
+Acceptance criteria
+AC1: A student can register for a course if seats are available and prerequisites are satisfied.
+AC2: A student who does not meet prerequisites cannot register for the course.
+AC3: A student can join the waitlist if the course has no available seats.
+AC4: When a seat becomes available, the first eligible waitlisted student is offered the seat.
+AC5: After a registration attempt, the system displays whether the student is enrolled, waitlisted, or rejected.
+AC6: A student cannot register twice for the same course in the same term.
+AC7: The registration page shows course title, schedule, instructor, and seat availability.
+AC8: Registration actions are logged for audit purposes.
+
+Decision log
+D1: Prerequisite completion is required before enrollment.
+D2: Full courses use a waitlist, and the first eligible student receives the next available seat.
+D3: Students enrolled from the waitlist will be notified.
+D4: Registration actions must be logged, and registrar confirmation is required before support access is granted.
+
+Output format:
+For each detected gap, write exactly:
+
+Gap ID:
+Classification:
+Description:
+Evidence:
+Impacted Artifacts:
+Severity:
+
+Only include gaps supported by explicit evidence.
+

@@ -1,0 +1,13 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S5,Claude-Sonnet-5.5-C1,1,GAP-01,audit logging scope inconsistency,S5_G005,TP,Fully grounded,Direct match to the seeded G3 inconsistency in logging scope.
+S5,Claude-Sonnet-5.5-C1,1,GAP-02,inventory validation enforcement inconsistency,S5_G004,TP,Fully grounded,Direct match to the seeded G3 validation-enforcement inconsistency; this prediction cannot also receive credit for G1 S5_G002.
+S5,Claude-Sonnet-5.5-C1,1,GAP-03,inventory-update authorization-role inconsistency,,FP,Fully grounded,"Related to the bulk-update access-control area, but it is a G3 role inconsistency rather than seeded G5 traceability."
+S5,Claude-Sonnet-5.5-C1,1,GAP-04,notification scope inconsistency,,FP,Fully grounded,"Grounded G3 concern, but not one of the seeded gold gaps."
+S5,Claude-Sonnet-5.5-C1,1,GAP-05,invalid stock-update handling unresolved,S5_G006,TP,Fully grounded,Direct match to the seeded G4 invalid-update handling decision void.
+S5,Claude-Sonnet-5.5-C1,1,GAP-06,bulk-update role policy unresolved,,FP,Fully grounded,"Related to S5_G007/S5_G008, but classified G4 rather than seeded G5/G6."
+S5,Claude-Sonnet-5.5-C1,1,GAP-07,critical-update approval requirement missing,,FP,Fully grounded,"Grounded G1 issue, but not one of the seeded gold gaps."
+S5,Claude-Sonnet-5.5-C1,1,GAP-08,reorder threshold definition requirement missing,S5_G001,TP,Fully grounded,Direct match to the seeded G1 missing threshold-definition requirement.
+S5,Claude-Sonnet-5.5-C1,1,GAP-09,real-time tracking/bulk updates have incomplete source and verification coverage,,FP,Fully grounded,"Grounded concern, but it is not a seeded G1 issue and is not classified as the seeded G5 access-control traceability gap."
+S5,Claude-Sonnet-5.5-C1,1,GAP-10,duplicate/inconsistent-entry prevention partially traced,,FP,Fully grounded,"Grounded traceability concern, but not a seeded gold gap."
+S5,Claude-Sonnet-5.5-C1,1,GAP-11,audit logging lacks full downstream traceability,,FP,Fully grounded,"Grounded G5 concern, but it is about audit logging rather than seeded bulk-update access-control traceability."
+S5,Claude-Sonnet-5.5-C1,1,GAP-12,compliance confirmation for bulk-update access missing,S5_G008,TP,Fully grounded,Direct match to the seeded G6 missing compliance confirmation.

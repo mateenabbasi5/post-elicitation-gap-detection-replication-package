@@ -1,0 +1,12 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S1,Claude-Sonnet-5.5-C1,1,GAP-01,cancellation deadline inconsistency,S1_G004,TP,Fully grounded,"Direct match to the seeded G3 cancellation-deadline contradiction across T2, R3, AC3/AC4, and D2."
+S1,Claude-Sonnet-5.5-C1,1,GAP-02,reminder channel inconsistency,S1_G005,TP,Fully grounded,Direct match to the seeded G3 email-versus-SMS inconsistency.
+S1,Claude-Sonnet-5.5-C1,1,GAP-03,reminder timing decision unresolved,S1_G006,TP,Fully grounded,Direct match to the seeded G4 unresolved reminder-timing decision; the output also explicitly notes the absence of a decision-log entry.
+S1,Claude-Sonnet-5.5-C1,1,GAP-04,staff access policy unresolved pending compliance confirmation,,FP,Fully grounded,"Grounded issue, but strict scoring does not match it to G8/G7 because it is classified as G4 rather than the seeded G6 stakeholder-silence or G5 traceability gap."
+S1,Claude-Sonnet-5.5-C1,1,GAP-05,authorized-staff restriction missing from requirements,,FP,Fully grounded,"Closely related to S1_G007, but the prediction is G1 whereas the seeded issue is G5; strict category matching makes this an FP."
+S1,Claude-Sonnet-5.5-C1,1,GAP-06,timezone handling unresolved,,FP,Fully grounded,"Related to seeded timezone gaps, but classified as G4 rather than G1 (S1_G001) or G2 (S1_G003)."
+S1,Claude-Sonnet-5.5-C1,1,GAP-07,R10 booking/cancellation recording lacks cross-artifact traceability,,FP,Fully grounded,"Grounded traceability concern, but it is not one of the seeded gold gaps."
+S1,Claude-Sonnet-5.5-C1,1,GAP-08,appointment-detail display/storage only partially traced,,FP,Fully grounded,"Grounded traceability concern, but it does not match a seeded gold gap under strict issue-boundary matching."
+S1,Claude-Sonnet-5.5-C1,1,GAP-09,available-slot display behavior incompletely specified,,FP,Fully grounded,"Artifact-grounded concern, but it is not a seeded gold gap under strict matching."
+S1,Claude-Sonnet-5.5-C1,1,GAP-10,staff record-update scope inconsistency,,FP,Fully grounded,"Grounded wording/scope concern, but it does not match a seeded G3 gold issue."
+S1,Claude-Sonnet-5.5-C1,1,GAP-11,compliance/security follow-up missing,S1_G008,TP,Fully grounded,Matches the seeded G6 compliance/security follow-up gap; the extra observation about doctor input does not prevent a strict match to the compliance component.

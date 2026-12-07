@@ -1,0 +1,90 @@
+Gap ID: GAP-01
+Classification: G3 Inconsistencies
+Description: The return window is 10 days in the transcript but 7 days in the specification, acceptance criteria and decision log. No artifact records a decision to change it from 10 to 7.
+Evidence: T2: "Returns should only be allowed within 10 days of delivery." R5: "within 7 days of delivery." AC1/AC2: 7-day threshold. D2: "Returns are allowed within 7 days of delivery."
+Impacted Artifacts: T2, R5, AC1, AC2, D2
+Severity: High
+
+Gap ID: GAP-02
+Classification: G3 Inconsistencies
+Description: The refund method conflicts. T4 and D1 require refunds to the original payment method, but R11 says the system supports multiple refund methods (card and wallet) with no restriction to the original method.
+Evidence: T4: "processed after approval using the original payment method." D1: "Refunds will be processed using the original payment method." R11: "support multiple refund methods, including card and wallet."
+Impacted Artifacts: T4, D1, R10, R11
+Severity: High
+
+Gap ID: GAP-03
+Classification: G4 Decision Voids
+Description: The timing of return status notifications was explicitly left undecided, and no artifact or decision log entry defines it. R12-R14 and AC6 define trigger events only, not when notifications are sent relative to those events.
+Evidence: T5: "we still need to decide exactly when those notifications should be sent." R12-R14 (events only). AC6: "Customers receive notifications when the return is requested, approved, rejected, or refunded." The decision log has no entry on notification timing.
+Impacted Artifacts: T5, R12, R13, R14, B3, AC6
+Severity: Medium
+
+Gap ID: GAP-04
+Classification: G4 Decision Voids
+Description: The staff access policy is unresolved. The compliance representative requires confirmation before release and D4 records the same dependency, but no confirmed policy exists.
+Evidence: T6: "compliance should confirm the access policy before release." D4: "compliance confirmation is required before release." R8/R9: admins review and approve or reject returns, with no policy defined.
+Impacted Artifacts: T6, R8, R9, R10, B4, B5, D4
+Severity: High
+
+Gap ID: GAP-05
+Classification: G1 Missing Requirements
+Description: T6 and D4 require that only authorized staff manage returns and refunds, but no requirement or acceptance criterion expresses or tests this restriction. R8 and R9 refer only to "admins," and no requirement covers who can initiate refunds (R10) or the support and finance roles in B4 and B5.
+Evidence: T6: "Only authorized staff should manage returns and refunds." D4: "Only authorized staff can manage returns." R8: "allow admins to review return requests." R9: "allow admins to approve or reject returns." No AC covers authorization.
+Impacted Artifacts: T6, D4, R8, R9, R10, B4, B5
+Severity: High
+
+Gap ID: GAP-06
+Classification: G1 Missing Requirements
+Description: T3, D3, B4 and AC4 require item inspection before refund approval, but the specification has no requirement for inspection. R8-R10 allow review, approval and refund initiation with no inspection step.
+Evidence: T3: "Returned items must be inspected before refund approval." D3: "Inspection is required before refund." AC4: "A returned item must be inspected before refund approval." R9/R10 contain no inspection condition.
+Impacted Artifacts: T3, D3, B4, B5, AC4, R9, R10
+Severity: High
+
+Gap ID: GAP-07
+Classification: G1 Missing Requirements
+Description: T7, B6 and AC3 require prevention of duplicate return requests for the same item, but the specification has no corresponding requirement. R6 covers only invalid requests, and R7 covers only unique Return IDs.
+Evidence: T7: "The system should prevent duplicate return requests for the same item." B6: "prevent duplicate return requests." AC3: "A duplicate return request for the same item is rejected." No R-item addresses duplicates.
+Impacted Artifacts: T7, B6, AC3, R6, R7
+Severity: Medium
+
+Gap ID: GAP-08
+Classification: G1 Missing Requirements
+Description: The customer representative asked that customers see the refund method and expected processing time before confirmation. No requirement, backlog item or acceptance criterion captures this.
+Evidence: T8: "Customers should see the refund method and expected processing time before confirmation." No R, B or AC item mentions displaying the refund method or processing time.
+Impacted Artifacts: T8, R10, R11, B2, AC7
+Severity: Medium
+
+Gap ID: GAP-09
+Classification: G4 Decision Voids
+Description: Handling of deadlines and status timestamps for customers in other timezones was raised but never resolved. The 7-day (or 10-day) window has no defined time reference.
+Evidence: T8: "We should also think about how deadlines and status timestamps are shown when customers are in another timezone." R5/AC1/AC2: day-based thresholds with no timezone. The decision log has no timezone entry.
+Impacted Artifacts: T8, R5, AC1, AC2, AC7, D2
+Severity: Medium
+
+Gap ID: GAP-10
+Classification: G5 Traceability Gaps
+Description: R3, R4 and R7 (item selection, mandatory return reason, unique Return ID) have no source in the transcript, backlog or decision log, and no acceptance criterion verifies them.
+Evidence: R3: "allow customers to select items for return." R4: "require a return reason before submission." R7: "generate a unique Return ID." No T, B or D item addresses these, and no AC tests them.
+Impacted Artifacts: R3, R4, R7
+Severity: Low
+
+Gap ID: GAP-11
+Classification: G5 Traceability Gaps
+Description: R2 (display eligible orders) and R8 (admin review) and the refund requirements R10-R11 lack acceptance criteria. B2 (eligibility visibility) is only indirectly covered by AC1/AC2, and the backlog assigns review to support agents (B4) while R8 assigns it to admins.
+Evidence: R2: "display eligible orders for return." B2: "know whether an order is eligible for return before I submit." R8: "allow admins to review return requests." B4: "As a support agent, I want to review return requests and inspect returned items." No AC verifies display of eligible orders or admin review.
+Impacted Artifacts: R2, R8, R10, R11, B2, B4, AC1-AC8
+Severity: Medium
+
+Gap ID: GAP-12
+Classification: G3 Inconsistencies
+Description: The actor for reviewing returns differs between the specification and the backlog. R8 and R9 name "admins," while B4 names support agents and B5 names finance users, and T6 refers to "authorized staff."
+Evidence: R8: "allow admins to review return requests." R9: "allow admins to approve or reject returns." B4: "As a support agent, I want to review return requests." B5: "As a finance user, I want to process refunds."
+Impacted Artifacts: R8, R9, R10, B4, B5, T6
+Severity: Medium
+
+Gap ID: GAP-13
+Classification: G6 Stakeholder Silence
+Description: Compliance input on the access policy is required before release (T6, D4), but no confirmation or follow-up from compliance is recorded in any artifact.
+Evidence: T6: "compliance should confirm the access policy before release." D4: "compliance confirmation is required before release." No artifact records compliance's confirmation.
+Impacted Artifacts: T6, D4, R8, R9
+Severity: Low

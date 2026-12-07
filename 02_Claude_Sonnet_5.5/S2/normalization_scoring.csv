@@ -1,0 +1,14 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S2,Claude-Sonnet-5.5-C1,1,GAP-01,return window inconsistency 10 vs 7 days,S2_G004,TP,Fully grounded,Direct match to the seeded G3 return-window conflict.
+S2,Claude-Sonnet-5.5-C1,1,GAP-02,refund method inconsistency,S2_G005,TP,Fully grounded,Direct match to the seeded G3 original-payment-method versus multiple-methods conflict.
+S2,Claude-Sonnet-5.5-C1,1,GAP-03,return-status notification timing unresolved,S2_G006,TP,Fully grounded,Direct match to the seeded G4 notification-timing decision void.
+S2,Claude-Sonnet-5.5-C1,1,GAP-04,returns/refunds access policy unresolved,,FP,Fully grounded,"Related to compliance gaps, but classified as G4 rather than the seeded G5/G6 issues."
+S2,Claude-Sonnet-5.5-C1,1,GAP-05,authorized-staff restriction missing from requirements,,FP,Fully grounded,"Related to S2_G007, but classified G1 instead of seeded G5; strict category matching makes this an FP."
+S2,Claude-Sonnet-5.5-C1,1,GAP-06,inspection-before-refund missing from specification,,FP,Fully grounded,"Grounded issue, but not one of the seeded gold gaps."
+S2,Claude-Sonnet-5.5-C1,1,GAP-07,duplicate-return prevention missing from specification,,FP,Fully grounded,"Grounded issue, but not one of the seeded gold gaps."
+S2,Claude-Sonnet-5.5-C1,1,GAP-08,refund processing time/display requirement missing,S2_G001,TP,Fully grounded,Matches the seeded G1 missing refund-processing-time requirement; the prediction additionally mentions refund-method visibility.
+S2,Claude-Sonnet-5.5-C1,1,GAP-09,timezone handling unresolved,,FP,Fully grounded,"Related to S2_G002, but classified as G4 rather than seeded G1."
+S2,Claude-Sonnet-5.5-C1,1,GAP-10,R3/R4/R7 lack cross-artifact traceability,,FP,Fully grounded,"Grounded traceability concern, but not a seeded gold gap."
+S2,Claude-Sonnet-5.5-C1,1,GAP-11,requirements lack acceptance/backlog traceability,,FP,Fully grounded,"Grounded traceability concern, but it does not match S2_G007 or another seeded issue."
+S2,Claude-Sonnet-5.5-C1,1,GAP-12,return-review actor inconsistency,,FP,Fully grounded,"Grounded role inconsistency, but not one of the seeded gold G3 gaps."
+S2,Claude-Sonnet-5.5-C1,1,GAP-13,compliance confirmation follow-up missing,S2_G008,TP,Fully grounded,Direct match to the seeded G6 compliance-confirmation gap.

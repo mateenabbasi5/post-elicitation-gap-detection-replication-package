@@ -1,0 +1,83 @@
+Gap ID: GAP-01
+Classification: G3 Inconsistencies
+Description: The scope of audit logging differs across artifacts. T7 and D3 require tracking of all inventory changes or actions, R8 covers inventory updates, but AC8 only requires logging of critical changes.
+Evidence: T7: "track all inventory changes for auditing purposes." D3: "All inventory actions will be logged for auditing." R8: "maintain audit logs of inventory updates." AC8: "Critical inventory changes are logged for auditing purposes."
+Impacted Artifacts: T7, R8, AC8, D3
+Severity: High
+
+Gap ID: GAP-02
+Classification: G3 Inconsistencies
+Description: The scope of validation differs. T3 and D2 require validation of all inventory updates, including bulk uploads, but R3 limits validation to updates entered through the standard update form, leaving bulk updates (R10) outside the specified validation.
+Evidence: T3: "Inventory updates, including bulk uploads, should be validated." D2: "Inventory updates must be validated before saving." R3: "validate inventory updates entered through the standard update form before saving." R10: "allow bulk stock updates."
+Impacted Artifacts: T3, R3, R10, B3, B6, D2
+Severity: High
+
+Gap ID: GAP-03
+Classification: G3 Inconsistencies
+Description: The role allowed to update inventory is defined inconsistently. T6 and D4 restrict updates to authorized users, but R7 restricts them to staff users and AC7 says staff users can update, so the authorization rule is not defined consistently. B3 and B5 refer to a generic "user".
+Evidence: T6: "Only authorized users should update or manage inventory data." R7: "restrict inventory updates to staff users." AC7: "Staff users can update inventory data." D4: "Only authorized users can update inventory data."
+Impacted Artifacts: T6, R1, R7, AC7, D4
+Severity: Medium
+
+Gap ID: GAP-04
+Classification: G3 Inconsistencies
+Description: The notification scope differs. T5 and AC6 cover low stock and reorder events, but R5 covers notifications about stock changes generally, a broader and different trigger set. The recipients also vary between staff (T5) and users (R5, B5, AC6).
+Evidence: T5: "notify staff about low stock and reorder actions." R5: "notify users about stock changes." B5: "notifications about low stock and reorder activity." AC6: "notifications for low stock and reorder events."
+Impacted Artifacts: T5, R5, B5, AC6
+Severity: Medium
+
+Gap ID: GAP-05
+Classification: G4 Decision Voids
+Description: The system behavior when an invalid stock update is submitted was explicitly left undecided. AC3 says the update is flagged for review, but no decision or requirement states whether the update is rejected, held, or saved, or who performs the review.
+Evidence: T8: "we still need to decide what the system should do when an invalid stock update is submitted." AC3: "An invalid inventory update is flagged for review." R3 and R4 define prevention but not handling. The decision log has no entry on invalid update handling.
+Impacted Artifacts: T8, R3, R4, B3, AC3, D2
+Severity: High
+
+Gap ID: GAP-06
+Classification: G4 Decision Voids
+Description: Which roles may perform bulk stock updates is unresolved. Compliance must confirm before release, and D4 records the dependency, but no role policy is defined.
+Evidence: T6: "compliance should confirm which roles may perform bulk stock updates before release." D4: "compliance confirmation is required before bulk-update access is enabled." R10: "allow bulk stock updates."
+Impacted Artifacts: T6, R10, B6, D4
+Severity: High
+
+Gap ID: GAP-07
+Classification: G1 Missing Requirements
+Description: T4 requires managers to approve critical updates, but no requirement or acceptance criterion captures an approval step. R6 and AC5 cover monitoring only, and "critical" is not defined in any artifact.
+Evidence: T4: "Managers should monitor stock levels and approve critical updates." R6: "allow managers to monitor inventory." AC5: "Managers can monitor inventory status and critical stock updates." B4 covers monitoring only.
+Impacted Artifacts: T4, R6, B4, AC5, AC8
+Severity: High
+
+Gap ID: GAP-08
+Classification: G1 Missing Requirements
+Description: T2 requires each item to have a defined reorder threshold, but no requirement or acceptance criterion covers defining or configuring thresholds. R2 and AC2 only reference a threshold or configured threshold.
+Evidence: T2: "each item should have a defined reorder threshold." R2: "below the reorder threshold." AC2: "below the configured threshold."
+Impacted Artifacts: T2, R2, B2, AC2, D1
+Severity: Medium
+
+Gap ID: GAP-09
+Classification: G1 Missing Requirements
+Description: R9 (real-time stock tracking) and R10 (bulk updates) have limited source and verification coverage. R9 has no transcript source, backlog item or acceptance criterion. R10 has no acceptance criterion and appears only in B6 combined with duplicate prevention. T6 and D4 mention bulk updates only as an access concern.
+Evidence: R9: "support real-time stock tracking." R10: "allow bulk stock updates." B6: "prevent duplicate entries and support bulk stock updates." No AC covers real-time tracking or bulk updates.
+Impacted Artifacts: R9, R10, B6, T3, T6
+Severity: Medium
+
+Gap ID: GAP-10
+Classification: G5 Traceability Gaps
+Description: Duplicate and inconsistent entry prevention is only partly traced. T8 requires prevention of duplicate or inconsistent entries, R4 covers duplicate or incorrect entries, but AC4 tests only duplicates and B6 mentions only duplicates. "Inconsistent" entries are not defined or verified.
+Evidence: T8: "Duplicate or inconsistent stock entries should be prevented." R4: "prevent duplicate or incorrect inventory entries." AC4: "Duplicate stock entries are prevented."
+Impacted Artifacts: T8, R4, B6, AC4
+Severity: Medium
+
+Gap ID: GAP-11
+Classification: G5 Traceability Gaps
+Description: Audit logging (R8, D3) has no backlog item and no acceptance criterion that matches its full scope, and T7 has no corresponding backlog story. Real-time notification and alert behavior is likewise not traced beyond AC6.
+Evidence: T7: "track all inventory changes for auditing purposes." R8: "maintain audit logs of inventory updates." D3: "All inventory actions will be logged for auditing." No B item addresses audit logging.
+Impacted Artifacts: T7, R8, D3, B1-B6
+Severity: Low
+
+Gap ID: GAP-12
+Classification: G6 Stakeholder Silence
+Description: Compliance confirmation of roles permitted to perform bulk updates is required before release (T6, D4), but no confirmation or follow-up from compliance is recorded in any artifact.
+Evidence: T6: "compliance should confirm which roles may perform bulk stock updates before release." D4: "compliance confirmation is required before bulk-update access is enabled." No artifact records the confirmation.
+Impacted Artifacts: T6, D4, R10
+Severity: Low

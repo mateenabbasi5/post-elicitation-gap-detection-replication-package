@@ -1,0 +1,66 @@
+Frozen S5 Seeded User Prompt
+
+"Analyze the following post-elicitation artifact bundle.
+
+Your task:
+Identify post-elicitation requirements gaps across the artifacts.
+
+Artifact bundle:
+
+Meeting transcript excerpts
+T1: Warehouse clerk: Staff should be able to update stock levels when items are added or removed.
+T2: Inventory manager: The system should automatically generate reorder alerts when stock is low, and each item should have a defined reorder threshold.
+T3: Quality analyst: Inventory updates, including bulk uploads, should be validated to prevent incorrect entries.
+T4: Inventory manager: Managers should monitor stock levels and approve critical updates.
+T5: Warehouse clerk: The system should notify staff about low stock and reorder actions.
+T6: Security representative: Only authorized users should update or manage inventory data, and compliance should confirm which roles may perform bulk stock updates before release.
+T7: Audit representative: The system should track all inventory changes for auditing purposes.
+T8: Inventory manager: Duplicate or inconsistent stock entries should be prevented, but we still need to decide what the system should do when an invalid stock update is submitted.
+
+Requirements specification
+R1: The system shall allow staff to update stock levels.
+R2: The system shall generate reorder alerts automatically when stock is below the reorder threshold.
+R3: The system shall validate inventory updates entered through the standard update form before saving.
+R4: The system shall prevent duplicate or incorrect inventory entries.
+R5: The system shall notify users about stock changes.
+R6: The system shall allow managers to monitor inventory.
+R7: The system shall restrict inventory updates to staff users.
+R8: The system shall maintain audit logs of inventory updates.
+R9: The system shall support real-time stock tracking.
+R10: The system shall allow bulk stock updates.
+
+User stories / backlog items
+B1: As a warehouse clerk, I want to update stock levels when inventory changes so that the system reflects current quantities.
+B2: As an inventory manager, I want automatic reorder alerts when stock is low so that replenishment can happen on time.
+B3: As a user, I want inventory updates validated before they are saved so that incorrect entries are prevented.
+B4: As a manager, I want to monitor stock levels and critical updates so that I can oversee inventory operations.
+B5: As a user, I want notifications about low stock and reorder activity so that I can respond quickly.
+B6: As the system, I want to prevent duplicate entries and support bulk stock updates.
+
+Acceptance criteria
+AC1: A staff user can update stock levels for an item when inventory is added or removed.
+AC2: A reorder alert is generated automatically when stock falls below the configured threshold.
+AC3: An invalid inventory update is flagged for review.
+AC4: Duplicate stock entries are prevented.
+AC5: Managers can monitor inventory status and critical stock updates.
+AC6: Users receive notifications for low stock and reorder events.
+AC7: Staff users can update inventory data.
+AC8: Critical inventory changes are logged for auditing purposes.
+
+Decision log
+D1: Reorder alerts will be triggered automatically when stock is below threshold.
+D2: Inventory updates must be validated before saving.
+D3: All inventory actions will be logged for auditing.
+D4: Only authorized users can update inventory data, and compliance confirmation is required before bulk-update access is enabled.
+
+Output format:
+For each detected gap, write exactly:
+
+Gap ID:
+Classification:
+Description:
+Evidence:
+Impacted Artifacts:
+Severity:
+
+Only include gaps supported by explicit evidence."
