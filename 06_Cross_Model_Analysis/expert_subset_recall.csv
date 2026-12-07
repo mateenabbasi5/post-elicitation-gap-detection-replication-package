@@ -1,0 +1,4 @@
+Model,Original_Gaps,Original_Recovered,Original_Recall,Subset_Gaps,Subset_Recovered,Subset_Recall
+ChatGPT,40,17,0.425,18,12,0.666666667
+Claude,40,23,0.575,18,13,0.722222222
+Gemini,40,15,0.375,18,12,0.666666667

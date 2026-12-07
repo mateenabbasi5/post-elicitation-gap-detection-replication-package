@@ -1,0 +1,4 @@
+Model,Predictions,Fully_Grounded,Partially_Grounded,Unsupported,EG
+ChatGPT,32,25,7,0,0.78125
+Claude,60,60,0,0,1.0
+Gemini,31,28,3,0,0.903225806

@@ -1,0 +1,4 @@
+Model,Gold_Gaps,Predictions,TP,FP,FN,Precision,Precision_Defined,Recall,F1,Fully_Grounded,Partially_Grounded,Unsupported,EG
+ChatGPT,40,32,17,15,23,0.53125,1,0.425,0.472222222,25,7,0,0.78125
+Claude,40,60,23,37,17,0.383333333,1,0.575,0.46,60,0,0,1.0
+Gemini,40,31,15,16,25,0.483870968,1,0.375,0.422535211,28,3,0,0.903225806
