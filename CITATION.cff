@@ -1,21 +1,66 @@
 cff-version: 1.2.0
-title: "Replication Package for Evidence-Grounded AI-Assisted Detection of Post-Elicitation Requirements Gaps Across Asynchronous Software Artifacts"
+
+title: "Replication Package for Evidence-Grounded Post-Elicitation Requirements Gap Detection Across Software Artifacts: A Multi-Model Benchmark Study"
+
 message: "If you use this replication package, please cite it as follows."
-type: software
+
+type: dataset
+
 authors:
-  - given-names: "Mateen Ahmed"
-    family-names: "Abbasi"
+  - family-names: "Abbasi"
+    given-names: "Mateen Ahmed"
     orcid: "https://orcid.org/0000-0001-8988-8816"
+
+- family-names: "Sami"
+    given-names: "Malik Abdul"
+
+  - family-names: "Siddeeq"
+    given-names: "Shahbaz"
+
+  - family-names: "Mikkonen"
+    given-names: "Tommi"
+
+  - family-names: "Ihantola"
+    given-names: "Petri"
+
+  - family-names: "Christophe"
+    given-names: "François"
+
+  - family-names: "Rasku"
+    given-names: "Jussi"
+
+  - family-names: "Zhang"
+    given-names: "Zheying"
+
+  - family-names: "Abrahamsson"
+    given-names: "Pekka"
+
+  - family-names: "Mäkitalo"
+    given-names: "Niko"
+
+
 repository-code: "https://github.com/mateenabbasi5/post-elicitation-gap-detection-replication-package"
+
 url: "https://github.com/mateenabbasi5/post-elicitation-gap-detection-replication-package"
-abstract: "Replication package for a benchmark-style evaluation of evidence-grounded AI-assisted detection of post-elicitation requirements gaps across asynchronous software engineering artifacts."
+
+abstract: >
+  Replication package for a multi-model benchmark study of evidence-grounded post-elicitation requirements gap detection across software artifacts. The package includes five controlled scenarios, 40 researcher-defined gold-standard requirements gaps, experimental records from three large language models, manual scoring records, post hoc false-positive audit materials, retrospective expert assessments, cross-model analysis, sensitivity analysis, and a Python reproduction script.
+
 keywords:
   - requirements engineering
   - large language models
   - post-elicitation analysis
-  - asynchronous artifacts
-  - traceability
+  - requirements gap detection
+  - evidence grounding
+  - software artifacts
+  - multi-model benchmark
+  - expert assessment
+  - empirical software engineering
   - replication package
+  - computational reproducibility
+
 license: "MIT"
-version: "1.0.0"
-date-released: "2026-04-13"
+
+version: "2.0.0"
+
+date-released: "2026-12-07"
