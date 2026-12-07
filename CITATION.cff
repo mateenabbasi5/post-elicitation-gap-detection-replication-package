@@ -11,7 +11,7 @@ authors:
     given-names: "Mateen Ahmed"
     orcid: "https://orcid.org/0000-0001-8988-8816"
 
-- family-names: "Sami"
+  - family-names: "Sami"
     given-names: "Malik Abdul"
 
   - family-names: "Siddeeq"
@@ -37,7 +37,6 @@ authors:
 
   - family-names: "Mäkitalo"
     given-names: "Niko"
-
 
 repository-code: "https://github.com/mateenabbasi5/post-elicitation-gap-detection-replication-package"
 
