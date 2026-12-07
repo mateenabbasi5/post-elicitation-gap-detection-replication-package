@@ -1,0 +1,11 @@
+Scenario,Criterion,Paired_Ratings,Identical_Ratings,Agreement_Percent,Cohens_Kappa
+S1,Validity,8,6,75,-0.066666667
+S1,Category_Fit,7,6,85.71428571,0.611111111
+S2,Validity,8,6,75,0.272727273
+S2,Category_Fit,6,4,66.66666667,0
+S3,Validity,8,4,50,0.111111111
+S3,Category_Fit,8,3,37.5,-0.176470588
+S4,Validity,8,5,62.5,-0.2
+S4,Category_Fit,8,5,62.5,0.225806452
+S5,Validity,8,1,12.5,0
+S5,Category_Fit,8,4,50,0.272727273

@@ -1,0 +1,11 @@
+Reviewer,Scenario,Domain,Clean_Bundle_Coherent,Scope_Coverage,Seeded_Changes_Plausible,Realism,Additional_Unlisted_Issues,Initial_Notes,Artifact_ID_Concerns,Other_Comments
+A,S1,Clinic appointment booking,Partly,Partial,Yes,4,,,,
+A,S2,E-commerce returns,Partly,Partial,Yes,4,,,,
+A,S3,University course registration,Partly,Partial,Yes,4,,,,
+A,S4,Travel reimbursement,Partly,Partial,Yes,4,,,,
+A,S5,Warehouse inventory,Partly,Partial,Yes,4,,,,
+B,S1,Clinic appointment booking,Yes,Adequate,Yes,5,No,"T5 - additional precision (not an issue) / T6 - additonal information about compliance policy / T8 - additional information on time zone / R3 - clear mistake, 12 hours instead of 24h / B3 - B5 inversion - irrelevant change / B4 - missing statement ""when I'm authorized to do so"" / AC3 and AC4 - consistency issue with R3 / AC8 - omission about ""staff authorization"" / D1 - SMS instead of email / D2 - consistency issue with R3 / D4 - ambiguous about compliance",,
+B,S2,E-commerce returns,Yes,Adequate,Partly,4,No,definition of user type admin (ambiguous) already from requirements / delay of 10 days in transcript but 7 days afterwards (inconsistency) / missing part about reviewing the returned order,,
+B,S3,University course registration,Yes,Adequate,Yes,5,No,,,"The seeded bundle transcript is actually more precise than the one of the clean bundle. Other artefacts in the seeded bundle seem unchanged from the clean version. Thus, I'd expect several missing requirements G1 to be identified"
+B,S4,Travel reimbursement,Yes,Adequate,Partly,3,No,"The seeded bundle contains many 4 additions in transcripts and 5 deletions in acceptance criteria. It is expected that mostly issues related to hidden assumptions, inconsistencies and traceability will be raised.",,
+B,S5,Warehouse inventory,Yes,Adequate,Yes,4,No,Additions to T2 and T6 should produce missing requirements. Precisions in T3 and T8 should produce inconsistencies and traceability issues.,,
