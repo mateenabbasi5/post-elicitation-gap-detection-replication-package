@@ -1,0 +1,4 @@
+Audit_Classification,Meaning,Count,Source
+A,Potential positive finding under a broader interpretation of the benchmark,2,Reported aggregate expert audit results
+B,Requirements-relevant issue with a category or issue-boundary mismatch,2,Reported aggregate expert audit results
+C,Finding not considered a genuine requirements gap within the scenario,3,Reported aggregate expert audit results
