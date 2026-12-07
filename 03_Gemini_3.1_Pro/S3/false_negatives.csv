@@ -1,0 +1,7 @@
+﻿Scenario,Gold_ID,Gap_Type,Notes_on_why_it_was_missed
+S3,S3_G001,G1,"Gemini reported a G5 traceability concern for the waitlist enrollment notification (GAP-05), but did not report the seeded G1 missing requirement for notification timing."
+S3,S3_G002,G1,Gemini raised timezone handling as a G4 decision void (GAP-03) rather than the seeded G1 missing requirement.
+S3,S3_G003,G2,Gemini did not identify the hidden assumption concerning prerequisite-equivalency handling.
+S3,S3_G004,G3,Gemini did not report the seeded G3 inconsistency in the waitlist seat-assignment rule.
+S3,S3_G007,G5,"Gemini reported a related audit-log access restriction as G1 (GAP-04), not as the seeded G5 traceability gap."
+S3,S3_G008,G6,"Gemini incorporated registrar confirmation into a G1 missing-requirement prediction (GAP-04), but did not report the seeded G6 missing follow-up."

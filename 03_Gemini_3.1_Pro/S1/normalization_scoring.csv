@@ -1,0 +1,7 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S1,Gemini-3.1-Pro-C1,1,GAP-01,cancellation deadline inconsistency,S1_G004,TP,Fully grounded,"Direct match to the seeded G3 cancellation-deadline contradiction across T2, R3, AC3/AC4, and D2."
+S1,Gemini-3.1-Pro-C1,1,GAP-02,reminder channel inconsistency,S1_G005,TP,Fully grounded,"Direct match to the seeded G3 email-versus-SMS contradiction across T5, R6, B3, AC7, and D1."
+S1,Gemini-3.1-Pro-C1,1,GAP-03,reminder timing decision unresolved,S1_G006,TP,Partially grounded,"Correctly identifies the seeded G4 unresolved reminder-timing decision, but the supporting evidence does not explicitly cite the absence of a final decision-log entry."
+S1,Gemini-3.1-Pro-C1,1,GAP-04,timezone handling unresolved,,FP,Fully grounded,"Related to S1_G001/S1_G003, but classified as G4 rather than the seeded G1 missing requirement or G2 hidden assumption."
+S1,Gemini-3.1-Pro-C1,1,GAP-05,authorized-staff and compliance restriction missing downstream,,FP,Fully grounded,"Grounded access/compliance issue, but classified as G1 rather than the seeded G5 traceability gap or G6 stakeholder-silence gap."
+S1,Gemini-3.1-Pro-C1,1,GAP-06,R10 booking/cancellation recording lacks downstream traceability,,FP,Fully grounded,"Grounded G5 concern, but it is not one of the seeded gold gaps."

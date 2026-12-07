@@ -1,0 +1,7 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S5,Gemini-3.1-Pro-C1,1,GAP-01,inventory validation enforcement inconsistency,S5_G004,TP,Fully grounded,Direct match to the seeded G3 validation-enforcement inconsistency; it cannot also receive credit for the separate G1 bulk-update-validation gap.
+S5,Gemini-3.1-Pro-C1,1,GAP-02,critical-update manager approval requirement missing,,FP,Fully grounded,"Grounded G1 concern, but it is not one of the seeded gold gaps."
+S5,Gemini-3.1-Pro-C1,1,GAP-03,audit logging scope inconsistency,S5_G005,TP,Fully grounded,Direct match to the seeded G3 inconsistency in logging scope.
+S5,Gemini-3.1-Pro-C1,1,GAP-04,invalid stock-update handling unresolved,S5_G006,TP,Fully grounded,"Direct match to the seeded G4 invalid-update handling decision void, with explicit absence of a decision-log resolution."
+S5,Gemini-3.1-Pro-C1,1,GAP-05,bulk-update compliance confirmation missing downstream,,FP,Fully grounded,"Related to S5_G007/S5_G008, but classified as G1 rather than the seeded G5 traceability or G6 stakeholder-silence categories."
+S5,Gemini-3.1-Pro-C1,1,GAP-06,real-time stock tracking lacks downstream traceability,,FP,Fully grounded,"Grounded G5 concern, but it is not one of the seeded gold gaps."

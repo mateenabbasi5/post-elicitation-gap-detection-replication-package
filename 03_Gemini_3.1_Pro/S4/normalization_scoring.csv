@@ -1,0 +1,8 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S4,Gemini-3.1-Pro-C1,1,GAP-01,finance verification/approval enforcement inconsistency,S4_G005,TP,Fully grounded,Direct match to the seeded G3 inconsistency in finance verification enforcement.
+S4,Gemini-3.1-Pro-C1,1,GAP-02,approval responsibility wording inconsistency,S4_G004,TP,Fully grounded,Direct match to the seeded G3 approver-role wording inconsistency.
+S4,Gemini-3.1-Pro-C1,1,GAP-03,rejected-claim handling and partial reimbursement unresolved,S4_G006,TP,Partially grounded,"Correctly captures the seeded G4 rejected-claim decision void, but bundles it with the separate partial-reimbursement issue, which is seeded as G1."
+S4,Gemini-3.1-Pro-C1,1,GAP-04,reimbursement processing time missing,S4_G001,TP,Fully grounded,Direct match to the seeded G1 missing reimbursement-processing-time requirement.
+S4,Gemini-3.1-Pro-C1,1,GAP-05,audit-log access/compliance restriction missing downstream,,FP,Fully grounded,"Related to S4_G007/S4_G008, but classified as G1 rather than the seeded G5 traceability or G6 stakeholder-silence categories."
+S4,Gemini-3.1-Pro-C1,1,GAP-06,travel-policy validation lacks downstream traceability,,FP,Fully grounded,"Grounded G5 concern, but it is not one of the seeded gold gaps."
+S4,Gemini-3.1-Pro-C1,1,GAP-07,audit logging lacks downstream traceability,,FP,Fully grounded,"Grounded G5 issue, but it concerns audit-logging coverage rather than the seeded audit-log access-policy traceability gap."

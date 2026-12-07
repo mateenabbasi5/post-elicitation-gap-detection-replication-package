@@ -1,0 +1,41 @@
+Gap ID: 01
+Classification: G3 Inconsistencies
+Description: There is a conflict regarding the timeframe for preventing duplicate course registrations. The meeting transcript and acceptance criteria specify the restriction applies to the "same term", while the requirements specification states the "same academic year".
+Evidence: T7 ("same course twice in the same term"), R6 ("same course in the same academic year"), AC6 ("same course in the same term").
+Impacted Artifacts: T7, R6, AC6
+Severity: High
+
+Gap ID: 02
+Classification: G4 Decision Voids
+Description: The duration for which a waitlist seat offer remains valid before moving to the next eligible student remains undecided, despite being explicitly noted as a pending decision during the meeting.
+Evidence: T4 ("we still need to decide how long that offer remains valid before it moves to the next student"), with no resolution in the Decision log (D2 only mentions the first eligible student receives it) or Requirements specification.
+Impacted Artifacts: T4, Requirements specification, Decision log
+Severity: Medium
+
+Gap ID: 03
+Classification: G4 Decision Voids
+Description: The handling of course times for students accessing the portal from different timezones was raised as a point of consideration during elicitation but remains completely unresolved, lacking any corresponding decisions, requirements, or acceptance criteria.
+Evidence: T8 ("We should also think about how course times are shown when students access the portal from another timezone."), completely absent in R, B, AC, and D artifacts.
+Impacted Artifacts: T8, Requirements specification, User stories, Acceptance criteria
+Severity: Medium
+
+Gap ID: 04
+Classification: G1 Missing Requirements
+Description: The access control requirement mandating registrar confirmation for who is allowed to view registration audit logs is missing from the requirements and acceptance criteria.
+Evidence: T6 ("the registrar’s office should confirm who is allowed to access those logs"), D4 ("registrar confirmation is required before support access is granted"), R8 ("record registration actions for audit purposes"), AC8 ("Registration actions are logged for audit purposes") with no mention of access restrictions.
+Impacted Artifacts: T6, D4, R8, AC8
+Severity: High
+
+Gap ID: 05
+Classification: G5 Traceability Gaps
+Description: The requirement to notify students when they are enrolled from the waitlist has no corresponding user stories or acceptance criteria to ensure the notification feature is implemented and tested.
+Evidence: R9 ("The system shall notify students when they are enrolled from the waitlist"), D3 ("Students enrolled from the waitlist will be notified"), with no traceability to any B (User stories) or AC (Acceptance criteria).
+Impacted Artifacts: R9, D3, User stories, Acceptance criteria
+Severity: Medium
+
+Gap ID: 06
+Classification: G5 Traceability Gaps
+Description: The system requirement to maintain a registration record for each course attempt is missing corresponding user stories and acceptance criteria.
+Evidence: R10 ("The system shall maintain a registration record for each course attempt"), with no traceability to any B (User stories) or AC (Acceptance criteria).
+Impacted Artifacts: R10, User stories, Acceptance criteria
+Severity: Low

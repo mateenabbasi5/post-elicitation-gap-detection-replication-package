@@ -1,0 +1,6 @@
+﻿Scenario,Gold_ID,Gap_Type,Notes_on_why_it_was_missed
+S2,S2_G002,G1,Gemini raised timezone handling as a G4 decision void (GAP-03) rather than the seeded G1 missing requirement.
+S2,S2_G003,G2,Gemini did not identify the hidden assumption that one global return policy applies to all customers.
+S2,S2_G006,G4,Gemini did not report the seeded G4 unresolved notification-timing decision.
+S2,S2_G007,G5,"Gemini reported the related authorized-staff/compliance issue as G1 (GAP-05), not as the seeded G5 traceability gap."
+S2,S2_G008,G6,"Gemini mentioned compliance confirmation within a G1 missing-requirement prediction (GAP-05), but did not report the seeded G6 missing follow-up."

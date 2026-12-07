@@ -1,0 +1,41 @@
+Gap ID: 01
+Classification: G3 Inconsistencies
+Description: There is a conflict regarding the cancellation deadline. The meeting transcript, acceptance criteria, and decision log define the deadline as 24 hours, but the requirements specification defines it as 12 hours.
+Evidence: T2 ("cancellation should only be allowed up to 24 hours"), R3 ("cancel appointments up to 12 hours"), AC3/AC4 ("24 hours"), D2 ("allowed only up to 24 hours").
+Impacted Artifacts: T2, R3, AC3, AC4, D2
+Severity: High
+
+Gap ID: 02
+Classification: G3 Inconsistencies
+Description: The communication channel for appointment reminders contradicts itself across the artifacts. The transcripts, requirements, user stories, and acceptance criteria specify email, while the decision log specifies SMS.
+Evidence: T5 ("Email is enough"), R6 ("reminder emails"), B3 ("email reminder"), AC7 ("reminder email"), D1 ("Reminder channel for release 1 is SMS.").
+Impacted Artifacts: T5, R6, B3, AC7, D1
+Severity: High
+
+Gap ID: 03
+Classification: G4 Decision Voids
+Description: The exact timing for sending appointment reminders has not been decided or defined, despite being explicitly flagged as a pending decision during elicitation.
+Evidence: T5 ("we still need to decide exactly when reminders should be sent"), R6 ("before scheduled appointments"), AC7 ("before the appointment").
+Impacted Artifacts: T5, R6, AC7
+Severity: Medium
+
+Gap ID: 04
+Classification: G4 Decision Voids
+Description: The handling of timezones for patients booking from different locations was raised in the meeting but remains unresolved, with no corresponding requirements, stories, or acceptance criteria.
+Evidence: T8 ("We should also think about how times are shown when patients book from another timezone."), completely absent in R, B, AC, and D artifacts.
+Impacted Artifacts: T8, Requirements specification, User stories, Acceptance criteria
+Severity: Medium
+
+Gap ID: 05
+Classification: G1 Missing Requirements
+Description: The security requirement restricting access to only "authorized" staff and mandating compliance confirmation is absent from the requirements and acceptance criteria, which broadly grant access to all "staff."
+Evidence: T6 ("Only authorized staff should be able to view or manage... compliance should confirm the access policy before release"), D4 ("Staff access policy requires compliance confirmation before release"), R8/R9 ("allow staff to view... allow staff to update"), AC8 ("Staff users can view or update").
+Impacted Artifacts: T6, D4, R8, R9, AC8
+Severity: High
+
+Gap ID: 06
+Classification: G5 Traceability Gaps
+Description: A system requirement exists for recording successful bookings and cancellations in the management system, but there are no corresponding user stories or acceptance criteria to ensure this behavior is implemented and tested.
+Evidence: R10 ("The system shall record successful appointment bookings and cancellations in the appointment management system"), with no traceability to any B (User stories) or AC (Acceptance criteria).
+Impacted Artifacts: R10, User stories, Acceptance criteria
+Severity: Low

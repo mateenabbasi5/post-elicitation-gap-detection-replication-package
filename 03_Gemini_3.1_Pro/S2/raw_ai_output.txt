@@ -1,0 +1,41 @@
+Gap ID: 01
+Classification: G3 Inconsistencies
+Description: There is a conflict regarding the return eligibility timeframe. The meeting transcript mentions a 10-day window, whereas the requirements, acceptance criteria, and decision log define it as a 7-day window.
+Evidence: T2 ("within 10 days of delivery"), R5 ("within 7 days of delivery"), AC1/AC2 ("7 days"), D2 ("within 7 days of delivery").
+Impacted Artifacts: T2, R5, AC1, AC2, D2
+Severity: High
+
+Gap ID: 02
+Classification: G3 Inconsistencies
+Description: There is a conflict regarding the allowed refund methods. The finance representative and the decision log state refunds must use the original payment method, while the requirements specify supporting multiple methods like card and wallet.
+Evidence: T4 ("using the original payment method"), D1 ("using the original payment method"), R11 ("support multiple refund methods, including card and wallet").
+Impacted Artifacts: T4, D1, R11
+Severity: High
+
+Gap ID: 03
+Classification: G4 Decision Voids
+Description: The handling of deadlines and status timestamps for customers located in different timezones was raised in the meeting but remains unresolved, lacking any corresponding decisions, requirements, or acceptance criteria.
+Evidence: T8 ("We should also think about how deadlines and status timestamps are shown when customers are in another timezone."), completely absent in R, B, AC, and D artifacts.
+Impacted Artifacts: T8, Requirements specification, User stories, Acceptance criteria
+Severity: Medium
+
+Gap ID: 04
+Classification: G1 Missing Requirements
+Description: The requested feature to display the refund method and expected processing time to the customer before they confirm their return is missing from the specifications, user stories, and acceptance criteria.
+Evidence: T8 ("Customers should see the refund method and expected processing time before confirmation."), absent from all R, B, and AC artifacts.
+Impacted Artifacts: T8, Requirements specification, User stories, Acceptance criteria
+Severity: Medium
+
+Gap ID: 05
+Classification: G1 Missing Requirements
+Description: The security and compliance requirement restricting access only to "authorized staff" and mandating a compliance confirmation before release is absent from the requirements and acceptance criteria, which broadly grant access to "admins".
+Evidence: T6 ("Only authorized staff should manage returns... and compliance should confirm the access policy before release"), D4 ("Only authorized staff can manage returns, and compliance confirmation is required"), R8/R9 ("allow admins to review... approve or reject returns"), with no corresponding AC for access policy verification.
+Impacted Artifacts: T6, D4, R8, R9, Acceptance criteria
+Severity: High
+
+Gap ID: 06
+Classification: G5 Traceability Gaps
+Description: System requirements exist for requiring a return reason and generating a unique Return ID, but there are no corresponding user stories or acceptance criteria to ensure these features are developed and tested.
+Evidence: R4 ("require a return reason before submission"), R7 ("generate a unique Return ID"), with no traceability to any B (User stories) or AC (Acceptance criteria).
+Impacted Artifacts: R4, R7, User stories, Acceptance criteria
+Severity: Low

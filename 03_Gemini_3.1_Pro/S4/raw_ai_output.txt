@@ -1,0 +1,48 @@
+Gap ID: 01
+Classification: G3 Inconsistencies
+Description: There is a conflict regarding the approvals required before reimbursement processing. The decision log specifies that both manager and finance approval are required, while the acceptance criteria state reimbursement is processed after manager approval alone.
+Evidence: D1 ("processed only after manager and finance approval"), T5 ("finance team should verify receipts before processing"), AC5 ("Reimbursement is processed after manager approval").
+Impacted Artifacts: T5, D1, AC5
+Severity: High
+
+Gap ID: 02
+Classification: G3 Inconsistencies
+Description: There is a conflict regarding who is authorized to approve claims. The meeting transcripts and decision log state that only "authorized personnel" can approve claims, but the requirements specification broadly grants this ability to all "staff."
+Evidence: T7 ("Only authorized personnel should approve reimbursement claims"), D4 ("Only authorized personnel can approve claims"), R10 ("The system shall allow staff to approve claims").
+Impacted Artifacts: T7, D4, R10
+Severity: High
+
+Gap ID: 03
+Classification: G4 Decision Voids
+Description: The process for handling rejected claims and whether partially reimbursable claims are supported remain undecided, despite being explicitly flagged as pending decisions during the meeting.
+Evidence: T8 ("we still need to decide what happens after a claim is rejected and whether partially reimbursable claims are supported"), completely absent in R, B, AC, and D artifacts.
+Impacted Artifacts: T8, Decision log, Requirements specification, User stories, Acceptance criteria
+Severity: Medium
+
+Gap ID: 04
+Classification: G1 Missing Requirements
+Description: The requirement for employees to see the expected reimbursement processing time after their claim receives final approval is missing from the specifications, user stories, and acceptance criteria.
+Evidence: T6 ("they should be able to see the expected reimbursement processing time after final approval"), absent from all R, B, and AC artifacts.
+Impacted Artifacts: T6, Requirements specification, User stories, Acceptance criteria
+Severity: Medium
+
+Gap ID: 05
+Classification: G1 Missing Requirements
+Description: The security and compliance requirement restricting access to audit logs and mandating a compliance confirmation before support access is granted is missing from the requirements and acceptance criteria.
+Evidence: T7 ("compliance should confirm who may access audit logs before release"), D4 ("compliance confirmation is required before support access to audit logs is granted"), R9 ("maintain audit logs for reimbursement activities") with no mention of access policies or compliance checks.
+Impacted Artifacts: T7, D4, R9, Acceptance criteria
+Severity: High
+
+Gap ID: 06
+Classification: G5 Traceability Gaps
+Description: The system requirement to validate claims according to the company travel policy has no corresponding user stories or acceptance criteria to ensure the business logic is properly implemented and tested.
+Evidence: R3 ("The system shall validate reimbursement claims according to company travel policy"), with no traceability to any B (User stories) or AC (Acceptance criteria).
+Impacted Artifacts: R3, User stories, Acceptance criteria
+Severity: Medium
+
+Gap ID: 07
+Classification: G5 Traceability Gaps
+Description: The system requirement to maintain audit logs for reimbursement activities lacks corresponding user stories and acceptance criteria.
+Evidence: R9 ("The system shall maintain audit logs for reimbursement activities"), with no traceability to any B (User stories) or AC (Acceptance criteria).
+Impacted Artifacts: R9, User stories, Acceptance criteria
+Severity: Low

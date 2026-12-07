@@ -1,0 +1,7 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S3,Gemini-3.1-Pro-C1,1,GAP-01,duplicate registration policy inconsistency,S3_G005,TP,Fully grounded,Direct match to the seeded G3 same-term versus same-academic-year conflict.
+S3,Gemini-3.1-Pro-C1,1,GAP-02,waitlist seat-offer validity period unresolved,S3_G006,TP,Fully grounded,Direct match to the seeded G4 unresolved seat-offer validity period; the output explicitly notes the absence of a resolution in the decision log.
+S3,Gemini-3.1-Pro-C1,1,GAP-03,timezone handling unresolved,,FP,Fully grounded,"Related to S3_G002, but classified as G4 rather than the seeded G1 missing requirement."
+S3,Gemini-3.1-Pro-C1,1,GAP-04,registrar-confirmed audit-log access restriction missing downstream,,FP,Fully grounded,"Related to S3_G007/S3_G008, but classified as G1 rather than the seeded G5 traceability or G6 stakeholder-silence categories."
+S3,Gemini-3.1-Pro-C1,1,GAP-05,waitlist enrollment notification lacks backlog/acceptance traceability,,FP,Fully grounded,"Grounded G5 issue, but it does not match the seeded G1 waitlist-notification-timing gap under strict issue/category matching."
+S3,Gemini-3.1-Pro-C1,1,GAP-06,course-attempt registration record lacks downstream traceability,,FP,Fully grounded,"Grounded G5 concern, but it is not one of the seeded gold gaps."

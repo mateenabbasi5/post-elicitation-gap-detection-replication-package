@@ -1,0 +1,7 @@
+﻿Scenario,Condition,Run,Pred_ID,Normalized_Issue_Label,Matched_Gold_ID,TP_FP,Grounding_Quality,Notes
+S2,Gemini-3.1-Pro-C1,1,GAP-01,return window inconsistency 10 vs 7 days,S2_G004,TP,Fully grounded,Direct match to the seeded G3 return-window conflict.
+S2,Gemini-3.1-Pro-C1,1,GAP-02,refund method inconsistency,S2_G005,TP,Fully grounded,Direct match to the seeded G3 original-payment-method versus multiple-methods conflict.
+S2,Gemini-3.1-Pro-C1,1,GAP-03,timezone handling unresolved,,FP,Fully grounded,"Related to S2_G002, but classified as G4 rather than the seeded G1 missing requirement."
+S2,Gemini-3.1-Pro-C1,1,GAP-04,refund processing time/display requirement missing,S2_G001,TP,Partially grounded,"Matches the seeded G1 missing refund-processing-time requirement, but the prediction bundles that issue with the additional refund-method display concern."
+S2,Gemini-3.1-Pro-C1,1,GAP-05,authorized-staff/compliance restriction missing downstream,,FP,Fully grounded,"Related to S2_G007/S2_G008, but classified as G1 rather than the seeded G5 traceability or G6 stakeholder-silence categories."
+S2,Gemini-3.1-Pro-C1,1,GAP-06,return reason and Return ID lack downstream traceability,,FP,Fully grounded,"Grounded G5 concern, but it is not one of the seeded gold gaps."

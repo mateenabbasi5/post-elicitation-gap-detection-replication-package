@@ -1,0 +1,5 @@
+﻿Scenario,Gold_ID,Gap_Type,Notes_on_why_it_was_missed
+S4,S4_G002,G1,"Gemini bundled partial reimbursement into the G4 unresolved-decision prediction (GAP-03), which was matched to S4_G006; it did not separately report the seeded G1 missing partial-reimbursement rule."
+S4,S4_G003,G2,Gemini did not identify the seeded G2 hidden assumption about what counts as a valid receipt.
+S4,S4_G007,G5,"Gemini reported related audit-log concerns as G1 (GAP-05) and a different G5 logging-traceability issue (GAP-07), but neither matched the seeded G5 audit-log access-policy traceability gap."
+S4,S4_G008,G6,Gemini mentioned the pending compliance confirmation within G1 GAP-05 but did not report the seeded G6 missing confirmation.

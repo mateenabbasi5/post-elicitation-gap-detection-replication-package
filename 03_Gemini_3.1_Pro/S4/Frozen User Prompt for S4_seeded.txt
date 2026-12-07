@@ -1,0 +1,65 @@
+S4 Seeded User Prompt
+"Analyze the following post-elicitation artifact bundle.
+
+Your task:
+Identify post-elicitation requirements gaps across the artifacts.
+
+Artifact bundle:
+
+Meeting transcript excerpts
+T1: Employee representative: Employees should be able to submit travel reimbursement claims from their account.
+T2: Finance officer: Employees must attach valid receipts for all submitted expenses.
+T3: Compliance representative: Claims should be validated according to company travel policy.
+T4: Manager: Managers should review and approve or reject claims.
+T5: Finance officer: The finance team should verify receipts before processing reimbursement.
+T6: Employee representative: Employees should receive notifications about claim status updates, and they should be able to see the expected reimbursement processing time after final approval.
+T7: Compliance representative: Only authorized personnel should approve reimbursement claims, and compliance should confirm who may access audit logs before release.
+T8: System analyst: The system should prevent duplicate or fraudulent claims, but we still need to decide what happens after a claim is rejected and whether partially reimbursable claims are supported.
+
+Requirements specification
+R1: The system shall allow employees to submit travel reimbursement claims.
+R2: The system shall require a receipt attachment for each submitted expense.
+R3: The system shall validate reimbursement claims according to company travel policy.
+R4: The system shall prevent duplicate reimbursement claims.
+R5: The system shall notify users of claim status updates.
+R6: The system shall allow managers to approve or reject claims.
+R7: The system shall allow the finance team to verify claims before reimbursement.
+R8: The system shall process reimbursement after approval.
+R9: The system shall maintain audit logs for reimbursement activities.
+R10: The system shall allow staff to approve claims.
+
+User stories / backlog items
+B1: As an employee, I want to submit a reimbursement claim from my account so that I can recover eligible travel expenses.
+B2: As an employee, I want to attach receipts for each expense so that my claim can be validated.
+B3: As an employee, I want to receive claim status updates so that I know whether my reimbursement is progressing.
+B4: As a reviewer, I want to approve or reject submitted claims.
+B5: As a finance officer, I want to process reimbursement for approved claims.
+B6: As the system, I want to prevent duplicate reimbursement claims so that fraud and repeated submissions are avoided.
+
+Acceptance criteria
+AC1: An employee can submit a reimbursement claim with all required claim details.
+AC2: A claim submitted without required receipts is rejected.
+AC3: A duplicate reimbursement claim is automatically rejected.
+AC4: A manager can approve or reject a submitted claim.
+AC5: Reimbursement is processed after manager approval.
+AC6: The system sends notifications when claim status changes.
+AC7: Employees can view claim status after submission.
+AC8: Authorized users can approve reimbursement claims.
+
+Decision log
+D1: Reimbursement will be processed only after manager and finance approval.
+D2: All claims must include valid receipts.
+D3: Duplicate claims will be automatically rejected.
+D4: Only authorized personnel can approve claims, and compliance confirmation is required before support access to audit logs is granted.
+
+Output format:
+For each detected gap, write exactly:
+
+Gap ID:
+Classification:
+Description:
+Evidence:
+Impacted Artifacts:
+Severity:
+
+Only include gaps supported by explicit evidence."

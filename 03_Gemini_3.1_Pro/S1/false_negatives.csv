@@ -1,0 +1,6 @@
+﻿Scenario,Gold_ID,Gap_Type,Notes_on_why_it_was_missed
+S1,S1_G001,G1,Gemini raised timezone handling as a G4 decision void (GAP-04) rather than reporting the seeded G1 missing requirement.
+S1,S1_G002,G1,"Gemini detected the unresolved reminder-timing decision as G4 (GAP-03, matched to S1_G006) but did not separately report the seeded G1 missing requirement for exact reminder timing."
+S1,S1_G003,G2,Gemini raised timezone handling as a G4 decision void but did not identify the seeded G2 hidden assumption that clinic-local time governs timezone behavior.
+S1,S1_G007,G5,"Gemini reported the related authorized-staff/compliance issue as G1 (GAP-05), not as the seeded G5 traceability gap."
+S1,S1_G008,G6,"Gemini mentioned the pending compliance confirmation within a G1 missing-requirement prediction (GAP-05), but did not report the seeded G6 missing follow-up."
