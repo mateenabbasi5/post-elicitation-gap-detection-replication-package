@@ -1,0 +1,11 @@
+# Preserve original archived bytes used for SHA-256 verification.
+/01_ChatGPT_5.4/** -text
+/02_Claude_Sonnet_5.5/** -text
+/03_Gemini_3.1_Pro/** -text
+# Derived analysis CSVs use canonical LF line endings.
+/04_Post_Hoc_False_Positive_Audit/*.csv text eol=lf
+/05_Retrospective_Expert_Assessment/*.csv text eol=lf
+/06_Cross_Model_Analysis/*.csv text eol=lf
+/source_file_manifest.csv text eol=lf
+*.md text eol=lf
+*.py text eol=lf
