@@ -2,7 +2,15 @@
 
 ## Preservation of Model Archives
 
-The package retains all 180 original files from the three model archives. The enclosing model-directory names are standardized; the original member filenames and file contents are unchanged. The `source_file_manifest.csv` file records each package path, source archive, original archive member path, and SHA-256 checksum. The manifest covers original model-archive files only, not the reconstructed record, reviewer extracts, documentation, or derived analyses.
+The package includes 180 files originating from the three model archives. The enclosing model-directory names are standardized and original member filenames are retained. Of these files, 170 are byte-identical to the original source archives; ten scenario-level Word metrics documents differ from their original archived versions.
+
+The `source_file_manifest.csv` file records each package path, source archive, original archive member path, the SHA-256 digest of the distributed file (`SHA256`), and the SHA-256 digest of the original source file (`Original_Source_SHA256`). The manifest covers the 180 model-archive-derived files, not the reconstructed record, reviewer extracts, documentation, or derived analyses.
+
+### Metrics Document Provenance and Manifest Update
+
+The ten affected files are `S1 metrics.docx` through `S5 metrics.docx` in the scenario directories of each of the Claude Sonnet 5.5 and Gemini 3.1 Pro model archives. The file versions distributed in Zenodo v2.0.0 (DOI: [10.5281/zenodo.24944750](https://doi.org/10.5281/zenodo.24944750)) had SHA-256 digests that differed from the original source digests recorded in that release. A direct comparison against the preserved original files confirmed that the numerical tables were unchanged. The text of the introductory paragraph differed by the removal of the phrase `; Run = 1`; internal Word document metadata and settings also differed.
+
+The current manifest records the digests of the distributed file versions from the v2.0.0 archive while retaining all original source digests in a separate column. This permits verification of the released files without presenting the ten modified documents as byte-identical source originals. No raw model output, frozen prompt, benchmark annotation, manual scoring decision, or quantitative result was changed. The reproduction script uses CSV records, not the affected Word documents, for its quantitative calculations.
 
 The original model outputs, frozen prompts, researcher-defined gold-standard annotations, and scoring decisions are preserved. The three model archives contain the same 40 gold-standard identifiers and annotations.
 
@@ -48,6 +56,6 @@ The seven candidate predictions are extracted from the original ChatGPT S2 and S
 
 ## Computational Verification
 
-The quantitative reproduction was checked against the archived overall detection and grounding metrics for all 15 model-scenario executions, accounting for their displayed rounding precision. The original source-archive checksums, prediction counts and raw-output identifiers/categories, gold-standard consistency, recorded false-negative lists, and expert rating extracts were also checked. The 40-row expert recall audit is derived from the recorded expert judgments and original strict true-positive matches.
+The quantitative reproduction was checked against the archived overall detection and grounding metrics for all 15 model-scenario executions, accounting for their displayed rounding precision. Source-file checksums, prediction counts and raw-output identifiers/categories, gold-standard consistency, recorded false-negative lists, and expert rating extracts were also checked. The comparison of the v2.0.0 distributed files with their original archived versions identified the ten documented Word-document differences. The 40-row expert recall audit is derived from the recorded expert judgments and original strict true-positive matches.
 
-The `--verify` option of the reproduction script checks the 180 original source-file SHA-256 digests and compares the 14 regenerated CSVs with the distributed derived CSVs. The script reproduces the quantitative calculations conditional on the recorded human scoring and expert judgments. It does not independently validate the benchmark annotations, establish the correctness of the scoring, or rerun the LLMs.
+The `--verify` option of the reproduction script checks the 180 distributed model-file SHA-256 digests recorded in the manifest and compares the 14 regenerated CSVs with the distributed derived CSVs. The original source digests are retained for provenance; verifying a distributed digest does not establish byte-for-byte identity with the original archive. The script reproduces the quantitative calculations conditional on the recorded human scoring and expert judgments. It does not independently validate the benchmark annotations, establish the correctness of the scoring, or rerun the LLMs.

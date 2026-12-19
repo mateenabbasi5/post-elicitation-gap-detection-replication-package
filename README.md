@@ -43,7 +43,7 @@ The recorded model conditions are ChatGPT (GPT-5.4), Claude Sonnet 5.5, and Gemi
 | [`04_Post_Hoc_False_Positive_Audit/`](04_Post_Hoc_False_Positive_Audit/) | Audit methodology, seven candidate predictions, and aggregate expert audit results. |
 | [`05_Retrospective_Expert_Assessment/`](05_Retrospective_Expert_Assessment/) | Review materials, de-identified reviewer assessments, and agreement statistics. |
 | [`06_Cross_Model_Analysis/`](06_Cross_Model_Analysis/) | Combined performance metrics, gap recovery, sensitivity analysis, and reproduction script. |
-| [`source_file_manifest.csv`](source_file_manifest.csv) | Source archive paths and SHA-256 checksums for the 180 original model-archive files. |
+| [`source_file_manifest.csv`](source_file_manifest.csv) | Source archive paths, distributed-file SHA-256 digests, and original-source SHA-256 digests for the 180 model-archive-derived files. |
 | [`PACKAGE_NOTES.md`](PACKAGE_NOTES.md) | Data provenance, archive conventions, documented inconsistencies, and reproducibility notes. |
 
 The model-specific scenario directories contain the original clean and seeded documents, frozen prompts, raw model outputs, gold-standard CSVs, prediction logs, normalization/scoring records, false-negative records, and archived metrics and workbooks. A separate ChatGPT S5 false-negative record was reconstructed from the original matching decisions. The quantitative analysis uses the CSV records rather than the metric tables embedded in Word documents or the replication workbooks.
@@ -117,7 +117,7 @@ For reproduction with an integrity check:
 python 06_Cross_Model_Analysis/reproduce_results.py --verify
 ```
 
-This option verifies the SHA-256 checksums of the 180 original archived files and compares the 14 regenerated CSVs with the distributed analytical CSVs.
+This option verifies the SHA-256 checksums of the 180 distributed model files and compares the 14 regenerated CSVs with the distributed analytical CSVs. The manifest also retains the original source checksums. Ten Claude and Gemini scenario-level metrics Word documents differ from their original source versions, but their numerical tables are unchanged. See [PACKAGE_NOTES.md](PACKAGE_NOTES.md) for provenance.
 
 The script recalculates pooled and scenario-level detection metrics, category-level metrics, evidence-grounding quality, gold-gap recovery, expert agreement, joint acceptance, rating distributions, and subset recall. It also reproduces the list of seven audit candidates from the original scoring records. The reported aggregate audit classifications are not recalculated from expert submissions because individual audit labels are not included.
 
