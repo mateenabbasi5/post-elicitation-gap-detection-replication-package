@@ -127,7 +127,7 @@ def run(root, out):
     print('Expert agreement:',agreement_rows[:2]); print('Joint acceptance:',len(joint));print('Subset recall:',[(r['Model'],r['Subset_Recovered'],r['Subset_Recall']) for r in subset]); print('Computed CSVs:',out)
 
 def verify(root, out):
-    """Check preserved source digests and deterministic analytical outputs."""
+    """Check distributed model-file digests and deterministic analytical outputs."""
     manifest=read_csv(root/'source_file_manifest.csv')
     if len(manifest)!=180 or len({r['Package_Path'] for r in manifest})!=180:
         raise ValueError('Unexpected source manifest size or duplicate paths')
@@ -152,7 +152,7 @@ def verify(root, out):
             if (root/rel).read_bytes()!=(out/rel).read_bytes():
                 raise ValueError(f'Derived CSV differs from distributed result: {rel}')
             count+=1
-    print(f'Verified {len(manifest)} original SHA-256 digests and {count} regenerated CSVs.')
+    print(f'Verified {len(manifest)} distributed-file SHA-256 digests and {count} regenerated CSVs.')
 
 
 def output_directory(root, requested):
@@ -169,7 +169,7 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1],help='Package root containing model folders and expert ratings')
     parser.add_argument('--output',type=Path,default=None,help='Output directory (default: ROOT/reproduced_results; inputs untouched)')
-    parser.add_argument('--verify',action='store_true',help='Check original SHA-256 digests and compare regenerated CSVs with distributed results')
+    parser.add_argument('--verify',action='store_true',help='Check distributed-file SHA-256 digests and compare regenerated CSVs with distributed results')
     args=parser.parse_args()
     if not __debug__:
         parser.error('Run Python without -O so consistency checks remain enabled')

@@ -82,7 +82,7 @@ python 06_Cross_Model_Analysis/reproduce_results.py --output PATH
 
 The script writes 14 derived CSVs across the corresponding analysis subdirectories. Output directories cannot overlap the source directories or package root. The script leaves the original experimental records and provided analytical results unchanged.
 
-The following command additionally verifies the original model-archive file checksums and compares the regenerated CSVs with the distributed derived CSVs:
+The following command additionally verifies the distributed model-file checksums recorded in the manifest and compares the regenerated CSVs with the distributed derived CSVs. Original source checksums are retained for provenance; the ten modified metrics Word documents are documented in [PACKAGE_NOTES.md](../PACKAGE_NOTES.md):
 
 ```bash
 python 06_Cross_Model_Analysis/reproduce_results.py --verify
